@@ -1,27 +1,46 @@
-#container {
-  text-align: center;
+.scene {
+  position: relative;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 
+/* 🌿 Background */
+.background {
   position: absolute;
-  left: 0;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
+  inset: 0;
+
+  background: url('/assets/button-bg.png') center/cover no-repeat;
+
+  z-index: 0;
 }
 
-#container strong {
-  font-size: 20px;
-  line-height: 26px;
-}
+.glass-panel {
+  position: relative;
+  z-index: 1;
 
-#container p {
-  font-size: 16px;
-  line-height: 22px;
+  width: 85%;
+  max-width: 420px;
+  height: 75%;
 
-  color: #8c8c8c;
+  border-radius: 35px;
 
-  margin: 0;
-}
+  /* 🧊 REAL glass */
+  background: rgba(255, 255, 255, 0.08);
 
-#container a {
-  text-decoration: none;
+  backdrop-filter: blur(3px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+
+  border: 1px solid rgba(255,255,255,0.2);
+
+  box-shadow:
+    0 25px 60px rgba(0,0,0,0.3),
+    inset 0 1px 0 rgba(255,255,255,0.25);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 30px;
 }
